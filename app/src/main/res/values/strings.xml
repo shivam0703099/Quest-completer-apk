@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Discord Quest Bot</string>
+    <string name="subtitle">Save your Discord accounts once, then tap Start to complete quests across all accounts one by one.</string>
+    <string name="saved_accounts_title">Saved Accounts</string>
+    <string name="btn_add_account">+ Add Account</string>
+    <string name="no_accounts_hint">No accounts saved yet. Tap "+ Add Account" to save one or more tokens.</string>
+    <string name="hint_webhook">Discord Webhook URL (Optional)</string>
+    <string name="btn_start">Start All Quests</string>
+    <string name="btn_stop">Stop Bot</string>
+    <string name="logs_title">Real-Time Logs</string>
+    <string name="btn_copy">Copy</string>
+    <string name="btn_clear">Clear</string>
+    <string name="logs_placeholder">Waiting to start… Save your accounts and tap Start All Quests.</string>
+    <string name="status_idle">Idle</string>
+    <string name="status_running">Running</string>
+    <string name="status_completed">Completed</string>
+    <string name="status_error">Error</string>
+    <string name="bg_perm_needed">Always-on background permission is off. Allow unrestricted battery usage so quests do not stop mid-run.</string>
+    <string name="btn_allow_bg">Allow</string>
+</resources>
